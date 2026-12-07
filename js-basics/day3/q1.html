@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .best {
+        color: crimson;
+        font-weight: 700;
+      }
+
+      .soldout {
+        color: gray;
+        text-decoration: line-through;
+      }
+    </style>
+    <script src="q1.js" defer></script>
+  </head>
+  <body>
+    <h1 id="cafe-title">KANT 카페 메뉴판</h1>
+    <ul class="menu-list">
+      <li class="menu">아메리카노</li>
+      <li class="menu">카페라떼</li>
+      <li class="menu">바닐라라떼</li>
+      <li class="menu">녹차라떼</li>
+    </ul>
+    <p id="notice"></p>
+
+    <h2>아메리카노 4,500원</h2>
+    <button id="minus" type="button">-</button>
+    <span id="qty">0</span>
+    <button id="plus" type="button">+</button>
+    <p>합계: <strong id="total">0원</strong></p>
+
+    <textarea
+      id="request"
+      maxlength="30"
+      rows="2"
+      placeholder="요청사항"
+    ></textarea>
+    <span id="req-len">0/30</span>
+  </body>
+</html>
