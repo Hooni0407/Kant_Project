@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+/kant-blog/
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
